@@ -1,5 +1,5 @@
 {
-  "init": "2026113000",
+  "init": "2026120100",
   "city": {
     "id": "new_york_new_jersey",
     "market": "New York / New Jersey",
@@ -42,14 +42,14 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 15.60204792022705,
-        "lead_hour": 18,
-        "valid_time": "2026-11-30 18:00 UTC"
+        "value": 8.588932037353516,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 19.36050033569336,
-        "lead_hour": 18,
-        "valid_time": "2026-11-30 18:00 UTC"
+        "value": 9.027050971984863,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -57,14 +57,14 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 61.235626220703125,
-        "lead_hour": 18,
-        "valid_time": "2026-11-30 18:00 UTC"
+        "value": 22.677791595458984,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 76.67671966552734,
-        "lead_hour": 18,
-        "valid_time": "2026-11-30 18:00 UTC"
+        "value": 24.071645736694336,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -72,14 +72,14 @@
       "product_label": "Probability > 1 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 9.545225143432617,
-        "lead_hour": 18,
-        "valid_time": "2026-11-30 18:00 UTC"
+        "value": 8.648765563964844,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 21.795452117919922,
-        "lead_hour": 18,
-        "valid_time": "2026-11-30 18:00 UTC"
+        "value": 9.251952171325684,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -87,14 +87,14 @@
       "product_label": "Probability > 2 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.9173929691314697,
-        "lead_hour": 132,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "value": 1.4986872673034668,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.9483397006988525,
-        "lead_hour": 132,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "value": 1.6303062438964844,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -102,13 +102,13 @@
       "product_label": "Probability > 2-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.17505884170532227,
-        "lead_hour": 192,
-        "valid_time": "2026-12-08 00:00 UTC"
+        "value": 0.2858757972717285,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.23368000984191895,
-        "lead_hour": 186,
+        "value": 0.38782358169555664,
+        "lead_hour": 162,
         "valid_time": "2026-12-07 18:00 UTC"
       }
     },
@@ -117,13 +117,13 @@
       "product_label": "Probability > 5-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.05412101745605469,
-        "lead_hour": 192,
-        "valid_time": "2026-12-08 00:00 UTC"
+        "value": 0.07231831550598145,
+        "lead_hour": 162,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.07697939872741699,
-        "lead_hour": 186,
+        "value": 0.11618733406066895,
+        "lead_hour": 162,
         "valid_time": "2026-12-07 18:00 UTC"
       }
     }
