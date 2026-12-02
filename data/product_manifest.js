@@ -1,6 +1,6 @@
 window.WC_PRODUCT_MANIFEST = {
   "init": "2026120200",
-  "created_utc": "2026-12-02 14:05 UTC",
+  "created_utc": "2026-12-02 14:35 UTC",
   "products_root": "products",
   "public_title": "Forecast Products and Downloads",
   "n_files": 35,
@@ -46,7 +46,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "gif",
       "size_bytes": 1789111,
       "size_mb": 1.706,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_gifs/2026120200_prob_gt_1inch_lead8.gif",
@@ -60,7 +60,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "gif",
       "size_bytes": 1330142,
       "size_mb": 1.269,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_gifs/2026120200_prob_gt_2inch_lead8.gif",
@@ -74,7 +74,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "gif",
       "size_bytes": 1497326,
       "size_mb": 1.428,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_gifs/2026120200_prob_gt_2yrARI_lead8.gif",
@@ -88,7 +88,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "gif",
       "size_bytes": 1363158,
       "size_mb": 1.3,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_gifs/2026120200_prob_gt_5yrARI_lead8.gif",
@@ -102,7 +102,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "gif",
       "size_bytes": 1468033,
       "size_mb": 1.4,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day1_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -116,7 +116,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 575924,
       "size_mb": 0.549,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day2_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -130,7 +130,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 613981,
       "size_mb": 0.586,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day3_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -144,7 +144,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 607667,
       "size_mb": 0.58,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day4_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -158,7 +158,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 602719,
       "size_mb": 0.575,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day5_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -172,7 +172,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 631046,
       "size_mb": 0.602,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day1_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -186,7 +186,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 570791,
       "size_mb": 0.544,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day2_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -200,7 +200,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 594308,
       "size_mb": 0.567,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day3_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -214,7 +214,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 585974,
       "size_mb": 0.559,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day4_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -228,7 +228,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 588412,
       "size_mb": 0.561,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day5_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -242,7 +242,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 618529,
       "size_mb": 0.59,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day1_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -256,7 +256,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 569787,
       "size_mb": 0.543,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day2_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -270,7 +270,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 584543,
       "size_mb": 0.557,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day3_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -284,7 +284,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 581747,
       "size_mb": 0.555,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day4_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -298,7 +298,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 581244,
       "size_mb": 0.554,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day5_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -312,7 +312,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 602864,
       "size_mb": 0.575,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day1_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -326,7 +326,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 568151,
       "size_mb": 0.542,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day2_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -340,7 +340,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 582506,
       "size_mb": 0.556,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day3_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -354,7 +354,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 578773,
       "size_mb": 0.552,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day4_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -368,7 +368,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 578329,
       "size_mb": 0.552,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/conus_ero_2x2/2026120200_Day5_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
@@ -382,7 +382,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "image",
       "size_bytes": 597233,
       "size_mb": 0.57,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/12h/2026120200_ANN12v4_12h_prob_gt_0p5inch_percent.grib2",
@@ -396,7 +396,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1359598,
       "size_mb": 1.297,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/24h/2026120200_ANN12v4_24h_prob_gt_0p5inch_24h.grib2",
@@ -410,7 +410,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1271882,
       "size_mb": 1.213,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/12h/2026120200_ANN12v4_12h_prob_gt_1inch_percent.grib2",
@@ -424,7 +424,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1359598,
       "size_mb": 1.297,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/24h/2026120200_ANN12v4_24h_prob_gt_1inch_24h.grib2",
@@ -438,7 +438,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1271882,
       "size_mb": 1.213,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/12h/2026120200_ANN12v4_12h_prob_gt_2inch_percent.grib2",
@@ -452,7 +452,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1359598,
       "size_mb": 1.297,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/24h/2026120200_ANN12v4_24h_prob_gt_2inch_24h.grib2",
@@ -466,7 +466,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1271882,
       "size_mb": 1.213,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/12h/2026120200_ANN12v4_12h_prob_gt_2yr12h_ari_percent.grib2",
@@ -480,7 +480,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1307053,
       "size_mb": 1.247,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/24h/2026120200_ANN12v4_24h_prob_gt_2yr24h_ari_24h.grib2",
@@ -494,7 +494,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1222727,
       "size_mb": 1.166,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/12h/2026120200_ANN12v4_12h_prob_gt_5yr12h_ari_percent.grib2",
@@ -508,7 +508,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1307053,
       "size_mb": 1.247,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     },
     {
       "path": "products/grib2/24h/2026120200_ANN12v4_24h_prob_gt_5yr24h_ari_24h.grib2",
@@ -522,7 +522,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1270403,
       "size_mb": 1.212,
-      "modified_utc": "2026-12-02 14:05 UTC"
+      "modified_utc": "2026-12-02 14:35 UTC"
     }
   ],
   "note": "Public-facing gallery with forecast animations, comparison maps, and individual GRIB2 forecast data files only."
