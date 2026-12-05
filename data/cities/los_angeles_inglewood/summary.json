@@ -1,5 +1,5 @@
 {
-  "init": "2026120400",
+  "init": "2026120500",
   "city": {
     "id": "los_angeles_inglewood",
     "market": "Los Angeles / Inglewood",
@@ -42,14 +42,14 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 0.3359762728214264,
-        "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "value": 0.037972450256347656,
+        "lead_hour": 66,
+        "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 1.0873881578445435,
-        "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "value": 0.210184708237648,
+        "lead_hour": 66,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -57,14 +57,14 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.05143880844116211,
+        "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.5267024040222168,
-        "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "value": 0.02409815788269043,
+        "lead_hour": 66,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -72,14 +72,14 @@
       "product_label": "Probability > 1 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.0005662441253662109,
+        "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.01703500747680664,
-        "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "value": 0.0002086162567138672,
+        "lead_hour": 66,
+        "valid_time": "2026-12-07 18:00 UTC"
       }
     },
     {
@@ -89,12 +89,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 2.384185791015625e-05,
+        "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       }
     },
     {
@@ -104,12 +104,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.0020563602447509766,
+        "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       }
     },
     {
@@ -119,12 +119,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.00013709068298339844,
+        "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-04 12:00 UTC"
+        "valid_time": "2026-12-05 12:00 UTC"
       }
     }
   ],
