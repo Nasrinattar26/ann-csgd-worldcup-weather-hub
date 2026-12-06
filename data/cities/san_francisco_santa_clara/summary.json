@@ -1,5 +1,5 @@
 {
-  "init": "2026120500",
+  "init": "2026120600",
   "city": {
     "id": "san_francisco_santa_clara",
     "market": "San Francisco Bay Area / Santa Clara",
@@ -42,13 +42,13 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 0.10303784906864166,
-        "lead_hour": 156,
+        "value": 0.09305527061223984,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.37999746203422546,
-        "lead_hour": 156,
+        "value": 0.2600056231021881,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       }
     },
@@ -57,13 +57,13 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.00013113021850585938,
-        "lead_hour": 156,
+        "value": 2.384185791015625e-05,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.36795735359191895,
-        "lead_hour": 156,
+        "value": 0.09119510650634766,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       }
     },
@@ -74,11 +74,11 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.03502964973449707,
-        "lead_hour": 156,
+        "value": 0.002652406692504883,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       }
     },
@@ -89,11 +89,11 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.0005125999450683594,
-        "lead_hour": 156,
+        "value": 5.9604644775390625e-06,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       }
     },
@@ -104,11 +104,11 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.0005066394805908203,
-        "lead_hour": 156,
+        "value": 5.9604644775390625e-06,
+        "lead_hour": 132,
         "valid_time": "2026-12-11 12:00 UTC"
       }
     },
@@ -119,12 +119,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 6.556510925292969e-05,
-        "lead_hour": 156,
-        "valid_time": "2026-12-11 12:00 UTC"
+        "value": 0.0,
+        "lead_hour": 12,
+        "valid_time": "2026-12-06 12:00 UTC"
       }
     }
   ],

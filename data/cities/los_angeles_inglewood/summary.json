@@ -1,5 +1,5 @@
 {
-  "init": "2026120500",
+  "init": "2026120600",
   "city": {
     "id": "los_angeles_inglewood",
     "market": "Los Angeles / Inglewood",
@@ -42,13 +42,13 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 0.037972450256347656,
-        "lead_hour": 66,
+        "value": 0.026272539049386978,
+        "lead_hour": 42,
         "valid_time": "2026-12-07 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.210184708237648,
-        "lead_hour": 66,
+        "value": 0.15492089092731476,
+        "lead_hour": 42,
         "valid_time": "2026-12-07 18:00 UTC"
       }
     },
@@ -59,11 +59,11 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.02409815788269043,
-        "lead_hour": 66,
+        "value": 0.0010371208190917969,
+        "lead_hour": 42,
         "valid_time": "2026-12-07 18:00 UTC"
       }
     },
@@ -74,12 +74,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.0002086162567138672,
-        "lead_hour": 66,
-        "valid_time": "2026-12-07 18:00 UTC"
+        "value": 0.0,
+        "lead_hour": 12,
+        "valid_time": "2026-12-06 12:00 UTC"
       }
     },
     {
@@ -89,12 +89,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       }
     },
     {
@@ -104,12 +104,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       }
     },
     {
@@ -119,12 +119,12 @@
       "nearest_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       },
       "box_max_peak": {
         "value": 0.0,
         "lead_hour": 12,
-        "valid_time": "2026-12-05 12:00 UTC"
+        "valid_time": "2026-12-06 12:00 UTC"
       }
     }
   ],
