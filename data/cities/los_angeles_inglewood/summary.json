@@ -1,5 +1,5 @@
 {
-  "init": "2026121600",
+  "init": "2026121700",
   "city": {
     "id": "los_angeles_inglewood",
     "market": "Los Angeles / Inglewood",
@@ -42,14 +42,14 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 2.223769187927246,
-        "lead_hour": 144,
-        "valid_time": "2026-12-22 00:00 UTC"
+        "value": 1.2062525749206543,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 2.752330780029297,
-        "lead_hour": 144,
-        "valid_time": "2026-12-22 00:00 UTC"
+        "value": 1.705917477607727,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       }
     },
     {
@@ -57,14 +57,14 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 4.516190528869629,
-        "lead_hour": 144,
-        "valid_time": "2026-12-22 00:00 UTC"
+        "value": 1.8097102642059326,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 5.868619918823242,
-        "lead_hour": 144,
-        "valid_time": "2026-12-22 00:00 UTC"
+        "value": 2.851104736328125,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       }
     },
     {
@@ -72,14 +72,14 @@
       "product_label": "Probability > 1 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 1.1071741580963135,
-        "lead_hour": 144,
-        "valid_time": "2026-12-22 00:00 UTC"
+        "value": 0.2818882465362549,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 1.643049716949463,
-        "lead_hour": 156,
-        "valid_time": "2026-12-22 12:00 UTC"
+        "value": 0.5019724369049072,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       }
     },
     {
@@ -87,14 +87,14 @@
       "product_label": "Probability > 2 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.09789466857910156,
-        "lead_hour": 156,
-        "valid_time": "2026-12-22 12:00 UTC"
+        "value": 0.010281801223754883,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.1861572265625,
-        "lead_hour": 156,
-        "valid_time": "2026-12-22 12:00 UTC"
+        "value": 0.02276897430419922,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       }
     },
     {
@@ -102,14 +102,14 @@
       "product_label": "Probability > 2-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.08172392845153809,
-        "lead_hour": 156,
-        "valid_time": "2026-12-22 12:00 UTC"
+        "value": 0.007957220077514648,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.7441878318786621,
-        "lead_hour": 150,
-        "valid_time": "2026-12-22 06:00 UTC"
+        "value": 0.09140968322753906,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       }
     },
     {
@@ -117,14 +117,14 @@
       "product_label": "Probability > 5-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.01971721649169922,
-        "lead_hour": 156,
-        "valid_time": "2026-12-22 12:00 UTC"
+        "value": 0.001049041748046875,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.28833746910095215,
-        "lead_hour": 150,
-        "valid_time": "2026-12-22 06:00 UTC"
+        "value": 0.022351741790771484,
+        "lead_hour": 114,
+        "valid_time": "2026-12-21 18:00 UTC"
       }
     }
   ],
