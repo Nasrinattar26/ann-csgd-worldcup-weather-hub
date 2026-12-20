@@ -1,6 +1,6 @@
 window.WC_PRODUCT_MANIFEST = {
-  "init": "2026121900",
-  "created_utc": "2026-12-19 14:05 UTC",
+  "init": "2026122000",
+  "created_utc": "2026-12-20 14:05 UTC",
   "products_root": "products",
   "public_title": "Forecast Products and Downloads",
   "n_files": 35,
@@ -35,8 +35,8 @@ window.WC_PRODUCT_MANIFEST = {
   },
   "files": [
     {
-      "path": "products/conus_gifs/2026121900_prob_gt_0p5inch_lead8.gif",
-      "name": "2026121900_prob_gt_0p5inch_lead8.gif",
+      "path": "products/conus_gifs/2026122000_prob_gt_0p5inch_lead8.gif",
+      "name": "2026122000_prob_gt_0p5inch_lead8.gif",
       "display_name": "Chance of 0.5+ inch rainfall animation",
       "category": "conus_gifs",
       "category_label": "Forecast animations",
@@ -44,13 +44,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 0.5+ inch rainfall",
       "domain": "CONUS",
       "kind": "gif",
-      "size_bytes": 1726232,
-      "size_mb": 1.646,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 1699862,
+      "size_mb": 1.621,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_gifs/2026121900_prob_gt_1inch_lead8.gif",
-      "name": "2026121900_prob_gt_1inch_lead8.gif",
+      "path": "products/conus_gifs/2026122000_prob_gt_1inch_lead8.gif",
+      "name": "2026122000_prob_gt_1inch_lead8.gif",
       "display_name": "Chance of 1+ inch rainfall animation",
       "category": "conus_gifs",
       "category_label": "Forecast animations",
@@ -58,13 +58,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 1+ inch rainfall",
       "domain": "CONUS",
       "kind": "gif",
-      "size_bytes": 1317023,
-      "size_mb": 1.256,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 1373822,
+      "size_mb": 1.31,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_gifs/2026121900_prob_gt_2inch_lead8.gif",
-      "name": "2026121900_prob_gt_2inch_lead8.gif",
+      "path": "products/conus_gifs/2026122000_prob_gt_2inch_lead8.gif",
+      "name": "2026122000_prob_gt_2inch_lead8.gif",
       "display_name": "Chance of 2+ inch rainfall animation",
       "category": "conus_gifs",
       "category_label": "Forecast animations",
@@ -72,13 +72,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 2+ inch rainfall",
       "domain": "CONUS",
       "kind": "gif",
-      "size_bytes": 966081,
-      "size_mb": 0.921,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 1073240,
+      "size_mb": 1.024,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_gifs/2026121900_prob_gt_2yrARI_lead8.gif",
-      "name": "2026121900_prob_gt_2yrARI_lead8.gif",
+      "path": "products/conus_gifs/2026122000_prob_gt_2yrARI_lead8.gif",
+      "name": "2026122000_prob_gt_2yrARI_lead8.gif",
       "display_name": "Chance of exceeding a 2-year rainfall threshold animation",
       "category": "conus_gifs",
       "category_label": "Forecast animations",
@@ -86,13 +86,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of exceeding a 2-year rainfall threshold",
       "domain": "CONUS",
       "kind": "gif",
-      "size_bytes": 1538471,
-      "size_mb": 1.467,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 1358700,
+      "size_mb": 1.296,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_gifs/2026121900_prob_gt_5yrARI_lead8.gif",
-      "name": "2026121900_prob_gt_5yrARI_lead8.gif",
+      "path": "products/conus_gifs/2026122000_prob_gt_5yrARI_lead8.gif",
+      "name": "2026122000_prob_gt_5yrARI_lead8.gif",
       "display_name": "Chance of exceeding a 5-year rainfall threshold animation",
       "category": "conus_gifs",
       "category_label": "Forecast animations",
@@ -100,13 +100,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of exceeding a 5-year rainfall threshold",
       "domain": "CONUS",
       "kind": "gif",
-      "size_bytes": 1222079,
-      "size_mb": 1.165,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 1414887,
+      "size_mb": 1.349,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day1_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day1_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day1_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day1_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of 1+ inch rainfall comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -114,13 +114,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 1+ inch rainfall",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 563176,
-      "size_mb": 0.537,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 574587,
+      "size_mb": 0.548,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day2_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day2_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day2_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day2_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of 1+ inch rainfall comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -128,13 +128,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 1+ inch rainfall",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 576546,
-      "size_mb": 0.55,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 566268,
+      "size_mb": 0.54,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day3_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day3_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day3_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day3_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of 1+ inch rainfall comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -142,27 +142,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 1+ inch rainfall",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 570790,
-      "size_mb": 0.544,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day4_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day4_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of 1+ inch rainfall comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_1inch",
-      "product_label": "Chance of 1+ inch rainfall",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 612484,
+      "size_bytes": 612057,
       "size_mb": 0.584,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day5_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day5_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day4_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day4_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of 1+ inch rainfall comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -170,13 +156,27 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 1+ inch rainfall",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 631909,
-      "size_mb": 0.603,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 641685,
+      "size_mb": 0.612,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day1_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day1_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day5_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day5_prob_gt_1inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of 1+ inch rainfall comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_1inch",
+      "product_label": "Chance of 1+ inch rainfall",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 601623,
+      "size_mb": 0.574,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day1_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day1_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of 2+ inch rainfall comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -184,27 +184,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 2+ inch rainfall",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 559931,
-      "size_mb": 0.534,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day2_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day2_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of 2+ inch rainfall comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_2inch",
-      "product_label": "Chance of 2+ inch rainfall",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 568712,
+      "size_bytes": 568563,
       "size_mb": 0.542,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day3_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day3_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day2_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day2_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of 2+ inch rainfall comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -212,83 +198,55 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of 2+ inch rainfall",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 562588,
-      "size_mb": 0.537,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day4_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day4_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of 2+ inch rainfall comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_2inch",
-      "product_label": "Chance of 2+ inch rainfall",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 595878,
-      "size_mb": 0.568,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day5_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day5_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of 2+ inch rainfall comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_2inch",
-      "product_label": "Chance of 2+ inch rainfall",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 617139,
-      "size_mb": 0.589,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day1_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day1_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_2yr",
-      "product_label": "Chance of exceeding a 2-year rainfall threshold",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 557521,
-      "size_mb": 0.532,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day2_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day2_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_2yr",
-      "product_label": "Chance of exceeding a 2-year rainfall threshold",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 564237,
-      "size_mb": 0.538,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day3_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day3_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_2yr",
-      "product_label": "Chance of exceeding a 2-year rainfall threshold",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 559593,
+      "size_bytes": 559959,
       "size_mb": 0.534,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day4_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day4_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day3_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day3_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of 2+ inch rainfall comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_2inch",
+      "product_label": "Chance of 2+ inch rainfall",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 594241,
+      "size_mb": 0.567,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day4_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day4_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of 2+ inch rainfall comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_2inch",
+      "product_label": "Chance of 2+ inch rainfall",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 623299,
+      "size_mb": 0.594,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day5_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day5_prob_gt_2inch_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of 2+ inch rainfall comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_2inch",
+      "product_label": "Chance of 2+ inch rainfall",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 592580,
+      "size_mb": 0.565,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day1_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day1_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -296,13 +254,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of exceeding a 2-year rainfall threshold",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 580693,
-      "size_mb": 0.554,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 564059,
+      "size_mb": 0.538,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day5_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day5_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day2_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day2_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -310,55 +268,55 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of exceeding a 2-year rainfall threshold",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 603498,
-      "size_mb": 0.576,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day1_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day1_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_5yr",
-      "product_label": "Chance of exceeding a 5-year rainfall threshold",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 556764,
-      "size_mb": 0.531,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day2_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day2_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_5yr",
-      "product_label": "Chance of exceeding a 5-year rainfall threshold",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 562686,
-      "size_mb": 0.537,
-      "modified_utc": "2026-12-19 14:05 UTC"
-    },
-    {
-      "path": "products/conus_ero_2x2/2026121900_Day3_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day3_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
-      "category": "conus_ero_2x2",
-      "category_label": "Forecast comparison maps",
-      "product_id": "prob_gt_5yr",
-      "product_label": "Chance of exceeding a 5-year rainfall threshold",
-      "domain": "CONUS",
-      "kind": "image",
-      "size_bytes": 559081,
+      "size_bytes": 558545,
       "size_mb": 0.533,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day4_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day4_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day3_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day3_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_2yr",
+      "product_label": "Chance of exceeding a 2-year rainfall threshold",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 585440,
+      "size_mb": 0.558,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day4_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day4_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_2yr",
+      "product_label": "Chance of exceeding a 2-year rainfall threshold",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 611017,
+      "size_mb": 0.583,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day5_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day5_prob_gt_2yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of exceeding a 2-year rainfall threshold comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_2yr",
+      "product_label": "Chance of exceeding a 2-year rainfall threshold",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 582227,
+      "size_mb": 0.555,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day1_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day1_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -366,13 +324,13 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of exceeding a 5-year rainfall threshold",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 579672,
-      "size_mb": 0.553,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 563098,
+      "size_mb": 0.537,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/conus_ero_2x2/2026121900_Day5_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
-      "name": "2026121900_Day5_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "path": "products/conus_ero_2x2/2026122000_Day2_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day2_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
       "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
       "category": "conus_ero_2x2",
       "category_label": "Forecast comparison maps",
@@ -380,13 +338,55 @@ window.WC_PRODUCT_MANIFEST = {
       "product_label": "Chance of exceeding a 5-year rainfall threshold",
       "domain": "CONUS",
       "kind": "image",
-      "size_bytes": 598954,
-      "size_mb": 0.571,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "size_bytes": 557506,
+      "size_mb": 0.532,
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/12h/2026121900_ANN12v4_12h_prob_gt_0p5inch_percent.grib2",
-      "name": "2026121900_ANN12v4_12h_prob_gt_0p5inch_percent.grib2",
+      "path": "products/conus_ero_2x2/2026122000_Day3_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day3_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_5yr",
+      "product_label": "Chance of exceeding a 5-year rainfall threshold",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 581320,
+      "size_mb": 0.554,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day4_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day4_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_5yr",
+      "product_label": "Chance of exceeding a 5-year rainfall threshold",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 604841,
+      "size_mb": 0.577,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/conus_ero_2x2/2026122000_Day5_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "name": "2026122000_Day5_prob_gt_5yr24h_ari_24h_CONUS_GEFS_ANN12v4_ERO_2x2.png",
+      "display_name": "Chance of exceeding a 5-year rainfall threshold comparison map",
+      "category": "conus_ero_2x2",
+      "category_label": "Forecast comparison maps",
+      "product_id": "prob_gt_5yr",
+      "product_label": "Chance of exceeding a 5-year rainfall threshold",
+      "domain": "CONUS",
+      "kind": "image",
+      "size_bytes": 577685,
+      "size_mb": 0.551,
+      "modified_utc": "2026-12-20 14:05 UTC"
+    },
+    {
+      "path": "products/grib2/12h/2026122000_ANN12v4_12h_prob_gt_0p5inch_percent.grib2",
+      "name": "2026122000_ANN12v4_12h_prob_gt_0p5inch_percent.grib2",
       "display_name": "Chance of 0.5+ inch rainfall forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -396,11 +396,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1359598,
       "size_mb": 1.297,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/24h/2026121900_ANN12v4_24h_prob_gt_0p5inch_24h.grib2",
-      "name": "2026121900_ANN12v4_24h_prob_gt_0p5inch_24h.grib2",
+      "path": "products/grib2/24h/2026122000_ANN12v4_24h_prob_gt_0p5inch_24h.grib2",
+      "name": "2026122000_ANN12v4_24h_prob_gt_0p5inch_24h.grib2",
       "display_name": "Chance of 0.5+ inch rainfall forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -410,11 +410,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1271882,
       "size_mb": 1.213,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/12h/2026121900_ANN12v4_12h_prob_gt_1inch_percent.grib2",
-      "name": "2026121900_ANN12v4_12h_prob_gt_1inch_percent.grib2",
+      "path": "products/grib2/12h/2026122000_ANN12v4_12h_prob_gt_1inch_percent.grib2",
+      "name": "2026122000_ANN12v4_12h_prob_gt_1inch_percent.grib2",
       "display_name": "Chance of 1+ inch rainfall forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -424,11 +424,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1359598,
       "size_mb": 1.297,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/24h/2026121900_ANN12v4_24h_prob_gt_1inch_24h.grib2",
-      "name": "2026121900_ANN12v4_24h_prob_gt_1inch_24h.grib2",
+      "path": "products/grib2/24h/2026122000_ANN12v4_24h_prob_gt_1inch_24h.grib2",
+      "name": "2026122000_ANN12v4_24h_prob_gt_1inch_24h.grib2",
       "display_name": "Chance of 1+ inch rainfall forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -438,11 +438,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1271882,
       "size_mb": 1.213,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/12h/2026121900_ANN12v4_12h_prob_gt_2inch_percent.grib2",
-      "name": "2026121900_ANN12v4_12h_prob_gt_2inch_percent.grib2",
+      "path": "products/grib2/12h/2026122000_ANN12v4_12h_prob_gt_2inch_percent.grib2",
+      "name": "2026122000_ANN12v4_12h_prob_gt_2inch_percent.grib2",
       "display_name": "Chance of 2+ inch rainfall forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -452,11 +452,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1359598,
       "size_mb": 1.297,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/24h/2026121900_ANN12v4_24h_prob_gt_2inch_24h.grib2",
-      "name": "2026121900_ANN12v4_24h_prob_gt_2inch_24h.grib2",
+      "path": "products/grib2/24h/2026122000_ANN12v4_24h_prob_gt_2inch_24h.grib2",
+      "name": "2026122000_ANN12v4_24h_prob_gt_2inch_24h.grib2",
       "display_name": "Chance of 2+ inch rainfall forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -466,11 +466,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1271882,
       "size_mb": 1.213,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/12h/2026121900_ANN12v4_12h_prob_gt_2yr12h_ari_percent.grib2",
-      "name": "2026121900_ANN12v4_12h_prob_gt_2yr12h_ari_percent.grib2",
+      "path": "products/grib2/12h/2026122000_ANN12v4_12h_prob_gt_2yr12h_ari_percent.grib2",
+      "name": "2026122000_ANN12v4_12h_prob_gt_2yr12h_ari_percent.grib2",
       "display_name": "Chance of exceeding a 2-year rainfall threshold forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -480,11 +480,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1307053,
       "size_mb": 1.247,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/24h/2026121900_ANN12v4_24h_prob_gt_2yr24h_ari_24h.grib2",
-      "name": "2026121900_ANN12v4_24h_prob_gt_2yr24h_ari_24h.grib2",
+      "path": "products/grib2/24h/2026122000_ANN12v4_24h_prob_gt_2yr24h_ari_24h.grib2",
+      "name": "2026122000_ANN12v4_24h_prob_gt_2yr24h_ari_24h.grib2",
       "display_name": "Chance of exceeding a 2-year rainfall threshold forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -494,11 +494,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1222727,
       "size_mb": 1.166,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/12h/2026121900_ANN12v4_12h_prob_gt_5yr12h_ari_percent.grib2",
-      "name": "2026121900_ANN12v4_12h_prob_gt_5yr12h_ari_percent.grib2",
+      "path": "products/grib2/12h/2026122000_ANN12v4_12h_prob_gt_5yr12h_ari_percent.grib2",
+      "name": "2026122000_ANN12v4_12h_prob_gt_5yr12h_ari_percent.grib2",
       "display_name": "Chance of exceeding a 5-year rainfall threshold forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -508,11 +508,11 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1307053,
       "size_mb": 1.247,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     },
     {
-      "path": "products/grib2/24h/2026121900_ANN12v4_24h_prob_gt_5yr24h_ari_24h.grib2",
-      "name": "2026121900_ANN12v4_24h_prob_gt_5yr24h_ari_24h.grib2",
+      "path": "products/grib2/24h/2026122000_ANN12v4_24h_prob_gt_5yr24h_ari_24h.grib2",
+      "name": "2026122000_ANN12v4_24h_prob_gt_5yr24h_ari_24h.grib2",
       "display_name": "Chance of exceeding a 5-year rainfall threshold forecast data",
       "category": "grib2",
       "category_label": "Downloadable forecast data",
@@ -522,7 +522,7 @@ window.WC_PRODUCT_MANIFEST = {
       "kind": "grib2",
       "size_bytes": 1270403,
       "size_mb": 1.212,
-      "modified_utc": "2026-12-19 14:05 UTC"
+      "modified_utc": "2026-12-20 14:05 UTC"
     }
   ],
   "note": "Public-facing gallery with forecast animations, comparison maps, and individual GRIB2 forecast data files only."
