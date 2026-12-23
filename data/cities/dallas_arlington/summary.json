@@ -1,5 +1,5 @@
 {
-  "init": "2026122200",
+  "init": "2026122300",
   "city": {
     "id": "dallas_arlington",
     "market": "Dallas / Arlington",
@@ -42,14 +42,14 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 3.382071018218994,
-        "lead_hour": 30,
-        "valid_time": "2026-12-23 06:00 UTC"
+        "value": 2.410823106765747,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 4.878816604614258,
-        "lead_hour": 30,
-        "valid_time": "2026-12-23 06:00 UTC"
+        "value": 3.0335373878479004,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       }
     },
     {
@@ -57,14 +57,14 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 5.470919609069824,
-        "lead_hour": 30,
-        "valid_time": "2026-12-23 06:00 UTC"
+        "value": 5.556207656860352,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 9.209853172302246,
-        "lead_hour": 30,
-        "valid_time": "2026-12-23 06:00 UTC"
+        "value": 7.057809829711914,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       }
     },
     {
@@ -72,14 +72,14 @@
       "product_label": "Probability > 1 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.671929121017456,
-        "lead_hour": 30,
-        "valid_time": "2026-12-23 06:00 UTC"
+        "value": 2.234935760498047,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 1.1794865131378174,
-        "lead_hour": 30,
-        "valid_time": "2026-12-23 06:00 UTC"
+        "value": 2.9431402683258057,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       }
     },
     {
@@ -87,14 +87,14 @@
       "product_label": "Probability > 2 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.054001808166503906,
-        "lead_hour": 192,
-        "valid_time": "2026-12-30 00:00 UTC"
+        "value": 0.5035758018493652,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.09046196937561035,
-        "lead_hour": 192,
-        "valid_time": "2026-12-30 00:00 UTC"
+        "value": 0.7034659385681152,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       }
     },
     {
@@ -102,14 +102,14 @@
       "product_label": "Probability > 2-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.003826618194580078,
-        "lead_hour": 192,
-        "valid_time": "2026-12-30 00:00 UTC"
+        "value": 0.08234381675720215,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.008749961853027344,
-        "lead_hour": 192,
-        "valid_time": "2026-12-30 00:00 UTC"
+        "value": 0.10738968849182129,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       }
     },
     {
@@ -117,14 +117,14 @@
       "product_label": "Probability > 5-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.0007331371307373047,
-        "lead_hour": 192,
-        "valid_time": "2026-12-30 00:00 UTC"
+        "value": 0.026971101760864258,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.0019073486328125,
-        "lead_hour": 192,
-        "valid_time": "2026-12-30 00:00 UTC"
+        "value": 0.03516674041748047,
+        "lead_hour": 186,
+        "valid_time": "2026-12-30 18:00 UTC"
       }
     }
   ],
