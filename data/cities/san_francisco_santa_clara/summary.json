@@ -1,5 +1,5 @@
 {
-  "init": "2026122600",
+  "init": "2026122700",
   "city": {
     "id": "san_francisco_santa_clara",
     "market": "San Francisco Bay Area / Santa Clara",
@@ -42,14 +42,14 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 26.26683235168457,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 30.221271514892578,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 27.92099952697754,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 33.892250061035156,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       }
     },
     {
@@ -57,14 +57,14 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 80.28756713867188,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 90.59720611572266,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 85.81312561035156,
-        "lead_hour": 24,
-        "valid_time": "2026-12-27 00:00 UTC"
+        "value": 93.74697875976562,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       }
     },
     {
@@ -72,14 +72,14 @@
       "product_label": "Probability > 1 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 44.34895324707031,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 56.74449157714844,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 48.75213623046875,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 65.47024536132812,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       }
     },
     {
@@ -87,14 +87,14 @@
       "product_label": "Probability > 2 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 7.8660430908203125,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 9.828323364257812,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 9.26572036743164,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 14.83481502532959,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       }
     },
     {
@@ -102,14 +102,14 @@
       "product_label": "Probability > 2-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 25.410747528076172,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 33.444034576416016,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 41.11034393310547,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 52.224266052246094,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       }
     },
     {
@@ -117,14 +117,14 @@
       "product_label": "Probability > 5-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 11.57955551147461,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 14.880889892578125,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 27.266143798828125,
-        "lead_hour": 114,
-        "valid_time": "2026-12-30 18:00 UTC"
+        "value": 35.5980224609375,
+        "lead_hour": 84,
+        "valid_time": "2026-12-30 12:00 UTC"
       }
     }
   ],
