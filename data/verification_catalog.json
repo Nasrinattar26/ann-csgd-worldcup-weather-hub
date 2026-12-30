@@ -1,8 +1,248 @@
 {
-  "generated_utc": "2026-12-29T14:28:20Z",
+  "generated_utc": "2026-12-30T14:31:14Z",
   "minimum_init": "2026060100",
-  "count": 12576,
+  "count": 12624,
   "items": [
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122900/thresholds/5yr24h_ari/Texas/2026122900_Day1_valid20261229_1200_to_20261230_1200_Texas_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122900/thresholds/2yr24h_ari/Texas/2026122900_Day1_valid20261229_1200_to_20261230_1200_Texas_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122900/thresholds/2inch/Texas/2026122900_Day1_valid20261229_1200_to_20261230_1200_Texas_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122900/thresholds/1inch/Texas/2026122900_Day1_valid20261229_1200_to_20261230_1200_Texas_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122900/thresholds/0p5inch/Texas/2026122900_Day1_valid20261229_1200_to_20261230_1200_Texas_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122900/amount/Texas/2026122900_Day1_valid20261229_1200_to_20261230_1200_Texas_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122900/thresholds/5yr24h_ari/CONUS/2026122900_Day1_valid20261229_1200_to_20261230_1200_CONUS_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122900/thresholds/2yr24h_ari/CONUS/2026122900_Day1_valid20261229_1200_to_20261230_1200_CONUS_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122900/thresholds/2inch/CONUS/2026122900_Day1_valid20261229_1200_to_20261230_1200_CONUS_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122900/thresholds/1inch/CONUS/2026122900_Day1_valid20261229_1200_to_20261230_1200_CONUS_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122900/thresholds/0p5inch/CONUS/2026122900_Day1_valid20261229_1200_to_20261230_1200_CONUS_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122900",
+      "day": "Day1",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122900/amount/CONUS/2026122900_Day1_valid20261229_1200_to_20261230_1200_CONUS_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122700/thresholds/5yr24h_ari/Texas/2026122700_Day3_valid20261229_1200_to_20261230_1200_Texas_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122700/thresholds/2yr24h_ari/Texas/2026122700_Day3_valid20261229_1200_to_20261230_1200_Texas_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122700/thresholds/2inch/Texas/2026122700_Day3_valid20261229_1200_to_20261230_1200_Texas_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122700/thresholds/1inch/Texas/2026122700_Day3_valid20261229_1200_to_20261230_1200_Texas_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122700/thresholds/0p5inch/Texas/2026122700_Day3_valid20261229_1200_to_20261230_1200_Texas_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122700/amount/Texas/2026122700_Day3_valid20261229_1200_to_20261230_1200_Texas_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122700/thresholds/5yr24h_ari/CONUS/2026122700_Day3_valid20261229_1200_to_20261230_1200_CONUS_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122700/thresholds/2yr24h_ari/CONUS/2026122700_Day3_valid20261229_1200_to_20261230_1200_CONUS_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122700/thresholds/2inch/CONUS/2026122700_Day3_valid20261229_1200_to_20261230_1200_CONUS_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122700/thresholds/1inch/CONUS/2026122700_Day3_valid20261229_1200_to_20261230_1200_CONUS_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122700/thresholds/0p5inch/CONUS/2026122700_Day3_valid20261229_1200_to_20261230_1200_CONUS_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122700",
+      "day": "Day3",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122700/amount/CONUS/2026122700_Day3_valid20261229_1200_to_20261230_1200_CONUS_amount_verification_2x2.png"
+    },
     {
       "init": "2026122700",
       "day": "Day2",
@@ -242,6 +482,126 @@
       "family": "amount",
       "threshold": "amount",
       "image": "products/verification/2026122700/amount/CONUS/2026122700_Day1_valid20261227_1200_to_20261228_1200_CONUS_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122600/thresholds/5yr24h_ari/Texas/2026122600_Day4_valid20261229_1200_to_20261230_1200_Texas_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122600/thresholds/2yr24h_ari/Texas/2026122600_Day4_valid20261229_1200_to_20261230_1200_Texas_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122600/thresholds/2inch/Texas/2026122600_Day4_valid20261229_1200_to_20261230_1200_Texas_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122600/thresholds/1inch/Texas/2026122600_Day4_valid20261229_1200_to_20261230_1200_Texas_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122600/thresholds/0p5inch/Texas/2026122600_Day4_valid20261229_1200_to_20261230_1200_Texas_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122600/amount/Texas/2026122600_Day4_valid20261229_1200_to_20261230_1200_Texas_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122600/thresholds/5yr24h_ari/CONUS/2026122600_Day4_valid20261229_1200_to_20261230_1200_CONUS_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122600/thresholds/2yr24h_ari/CONUS/2026122600_Day4_valid20261229_1200_to_20261230_1200_CONUS_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122600/thresholds/2inch/CONUS/2026122600_Day4_valid20261229_1200_to_20261230_1200_CONUS_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122600/thresholds/1inch/CONUS/2026122600_Day4_valid20261229_1200_to_20261230_1200_CONUS_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122600/thresholds/0p5inch/CONUS/2026122600_Day4_valid20261229_1200_to_20261230_1200_CONUS_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122600",
+      "day": "Day4",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122600/amount/CONUS/2026122600_Day4_valid20261229_1200_to_20261230_1200_CONUS_amount_verification_2x2.png"
     },
     {
       "init": "2026122600",
@@ -602,6 +962,126 @@
       "family": "amount",
       "threshold": "amount",
       "image": "products/verification/2026122600/amount/CONUS/2026122600_Day1_valid20261226_1200_to_20261227_1200_CONUS_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122500/thresholds/5yr24h_ari/Texas/2026122500_Day5_valid20261229_1200_to_20261230_1200_Texas_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122500/thresholds/2yr24h_ari/Texas/2026122500_Day5_valid20261229_1200_to_20261230_1200_Texas_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122500/thresholds/2inch/Texas/2026122500_Day5_valid20261229_1200_to_20261230_1200_Texas_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122500/thresholds/1inch/Texas/2026122500_Day5_valid20261229_1200_to_20261230_1200_Texas_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122500/thresholds/0p5inch/Texas/2026122500_Day5_valid20261229_1200_to_20261230_1200_Texas_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "Texas",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122500/amount/Texas/2026122500_Day5_valid20261229_1200_to_20261230_1200_Texas_amount_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "5yr24h_ari",
+      "image": "products/verification/2026122500/thresholds/5yr24h_ari/CONUS/2026122500_Day5_valid20261229_1200_to_20261230_1200_CONUS_5yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2yr24h_ari",
+      "image": "products/verification/2026122500/thresholds/2yr24h_ari/CONUS/2026122500_Day5_valid20261229_1200_to_20261230_1200_CONUS_2yr24h_ari_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "2inch",
+      "image": "products/verification/2026122500/thresholds/2inch/CONUS/2026122500_Day5_valid20261229_1200_to_20261230_1200_CONUS_2inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "1inch",
+      "image": "products/verification/2026122500/thresholds/1inch/CONUS/2026122500_Day5_valid20261229_1200_to_20261230_1200_CONUS_1inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "threshold",
+      "threshold": "0p5inch",
+      "image": "products/verification/2026122500/thresholds/0p5inch/CONUS/2026122500_Day5_valid20261229_1200_to_20261230_1200_CONUS_0p5inch_verification_2x2.png"
+    },
+    {
+      "init": "2026122500",
+      "day": "Day5",
+      "valid_start_utc": "2026-12-29 12:00Z",
+      "valid_end_utc": "2026-12-30 12:00Z",
+      "domain": "CONUS",
+      "family": "amount",
+      "threshold": "amount",
+      "image": "products/verification/2026122500/amount/CONUS/2026122500_Day5_valid20261229_1200_to_20261230_1200_CONUS_amount_verification_2x2.png"
     },
     {
       "init": "2026122500",
