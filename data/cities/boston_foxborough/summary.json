@@ -1,5 +1,5 @@
 {
-  "init": "2026123100",
+  "init": "2027010100",
   "city": {
     "id": "boston_foxborough",
     "market": "Boston / Foxborough",
@@ -42,14 +42,14 @@
       "product_label": "Expected precipitation",
       "units": "mm per 12h",
       "nearest_peak": {
-        "value": 2.6734092235565186,
-        "lead_hour": 72,
-        "valid_time": "2027-01-03 00:00 UTC"
+        "value": 2.643313407897949,
+        "lead_hour": 168,
+        "valid_time": "2027-01-08 00:00 UTC"
       },
       "box_max_peak": {
-        "value": 3.7663300037384033,
-        "lead_hour": 72,
-        "valid_time": "2027-01-03 00:00 UTC"
+        "value": 3.056243658065796,
+        "lead_hour": 168,
+        "valid_time": "2027-01-08 00:00 UTC"
       }
     },
     {
@@ -57,14 +57,14 @@
       "product_label": "Probability > 0.5 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 3.334343433380127,
-        "lead_hour": 192,
+        "value": 5.654329299926758,
+        "lead_hour": 168,
         "valid_time": "2027-01-08 00:00 UTC"
       },
       "box_max_peak": {
-        "value": 5.001097679138184,
-        "lead_hour": 72,
-        "valid_time": "2027-01-03 00:00 UTC"
+        "value": 6.747472286224365,
+        "lead_hour": 168,
+        "valid_time": "2027-01-08 00:00 UTC"
       }
     },
     {
@@ -72,13 +72,13 @@
       "product_label": "Probability > 1 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.9245634078979492,
-        "lead_hour": 192,
+        "value": 1.5255272388458252,
+        "lead_hour": 168,
         "valid_time": "2027-01-08 00:00 UTC"
       },
       "box_max_peak": {
-        "value": 1.417219638824463,
-        "lead_hour": 192,
+        "value": 1.9115269184112549,
+        "lead_hour": 168,
         "valid_time": "2027-01-08 00:00 UTC"
       }
     },
@@ -87,13 +87,13 @@
       "product_label": "Probability > 2 inch",
       "units": "%",
       "nearest_peak": {
-        "value": 0.1032710075378418,
-        "lead_hour": 192,
-        "valid_time": "2027-01-08 00:00 UTC"
+        "value": 0.1636028289794922,
+        "lead_hour": 180,
+        "valid_time": "2027-01-08 12:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.18031001091003418,
-        "lead_hour": 192,
+        "value": 0.2126932144165039,
+        "lead_hour": 168,
         "valid_time": "2027-01-08 00:00 UTC"
       }
     },
@@ -102,14 +102,14 @@
       "product_label": "Probability > 2-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.01938939094543457,
-        "lead_hour": 192,
-        "valid_time": "2027-01-08 00:00 UTC"
+        "value": 0.03255009651184082,
+        "lead_hour": 186,
+        "valid_time": "2027-01-08 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.04003643989562988,
-        "lead_hour": 192,
-        "valid_time": "2027-01-08 00:00 UTC"
+        "value": 0.04935860633850098,
+        "lead_hour": 186,
+        "valid_time": "2027-01-08 18:00 UTC"
       }
     },
     {
@@ -117,14 +117,14 @@
       "product_label": "Probability > 5-year 12-h ARI",
       "units": "%",
       "nearest_peak": {
-        "value": 0.003945827484130859,
-        "lead_hour": 192,
-        "valid_time": "2027-01-08 00:00 UTC"
+        "value": 0.0070035457611083984,
+        "lead_hour": 186,
+        "valid_time": "2027-01-08 18:00 UTC"
       },
       "box_max_peak": {
-        "value": 0.009191036224365234,
-        "lead_hour": 192,
-        "valid_time": "2027-01-08 00:00 UTC"
+        "value": 0.01188516616821289,
+        "lead_hour": 186,
+        "valid_time": "2027-01-08 18:00 UTC"
       }
     }
   ],
